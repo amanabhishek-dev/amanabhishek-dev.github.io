@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aman Abhishek - Consultant | FDE. Python, PySpark, data pipelines and AI-assisted automation.">
+  
+  <meta name="referrer" content="no-referrer">
+  <title>Aman Abhishek | Consultant | FDE</title>
+  <style>
+    :root { color-scheme: light; --ink: #202724; --muted: #52605a; --accent: #23604c; --line: #dce3de; --paper: #fff; --surface: #edf1ee; }
+    * { box-sizing: border-box; }
+    html { letter-spacing: 0; }
+    body { margin: 0; color: var(--ink); background: var(--surface); font: 15px/1.6 "Segoe UI", "Helvetica Neue", sans-serif; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    a:not([href]) { color: var(--muted); text-decoration: none; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .editor { max-width: 960px; margin: 24px auto 12px; padding: 0 12px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .status { margin: 0; font-size: 12px; color: var(--muted); }
+    .actions { display: flex; gap: 6px; flex-shrink: 0; }
+    .length { display: flex; gap: 4px; }
+    .length button { width: auto; padding: 0 12px; white-space: nowrap; }
+    body.compact .full-only, body:not(.compact) .short-only { display: none; }
+    button { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #bdcac1; border-radius: 4px; background: #fff; color: var(--ink); cursor: pointer; }
+    button:hover, button[aria-pressed="true"] { background: #deebe3; border-color: var(--accent); }
+    button svg { width: 18px; height: 18px; stroke: currentColor; stroke-width: 1.75; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .resume { max-width: 960px; margin: 0 auto 56px; padding: 54px 64px; background: var(--paper); border-top: 5px solid var(--accent); box-shadow: 0 6px 32px #203b2910; }
+    .identity { padding-bottom: 25px; border-bottom: 1px solid var(--line); }
+    h1 { margin: 0 0 9px; font: 500 44px/1.15 Georgia, "Times New Roman", serif; letter-spacing: 0; overflow-wrap: anywhere; }
+    .headline { margin: 0; font-size: 16px; font-weight: 600; color: var(--accent); }
+    .contact { display: flex; flex-wrap: wrap; gap: 5px 18px; margin-top: 12px; font-size: 13px; color: var(--muted); }
+    .contact > * { min-width: 0; overflow-wrap: anywhere; }
+    .contact a[href] { font-weight: 600; }
+    .contact svg { width: 1em; height: 1em; vertical-align: -0.14em; fill: none; stroke: currentColor; stroke-width: 1.7; }
+    .contact a:not([href]) .label, .contact a[href] .profile-url { display: none; }
+    .contact a:has([data-optional][data-placeholder="true"]:not([contenteditable])) { display: none; }
+    .contact [data-optional][contenteditable][data-placeholder="true"]::before { content: "GitHub URL (optional)"; }
+    section { padding-top: 24px; }
+    h2 { margin: 0 0 10px; color: var(--accent); font-size: 12px; line-height: 1.5; text-transform: uppercase; letter-spacing: 0; font-weight: 700; }
+    h3 { margin: 0; font-size: 16px; line-height: 1.5; font-weight: 650; }
+    p { margin: 0 0 10px; }
+    .summary { font-size: 15.5px; line-height: 1.65; }
+    .skills { margin: 0; }
+    .skills p { margin-bottom: 6px; }
+    .skills strong { font-weight: 650; }
+    .role-meta { margin: 4px 0 12px; color: var(--muted); font-size: 13px; }
+    .workstream { margin: 18px 0 8px; font-size: 14px; line-height: 1.5; font-weight: 650; break-after: avoid; }
+    .workstream-context { color: var(--muted); font-size: 13px; }
+    ul { margin: 0; padding-left: 19px; }
+    li { padding-left: 3px; margin-bottom: 8px; }
+    li::marker { color: #657b6c; }
+    .project + .project { margin-top: 16px; }
+    .project p { margin: 5px 0 0; }
+    .qualification + .qualification { margin-top: 12px; }
+    .qualification p { margin: 3px 0 0; font-size: 13px; color: var(--muted); }
+    .recognition { border-top: 1px solid var(--line); margin-top: 24px; }
+    [data-edit] { overflow-wrap: anywhere; }
+    [contenteditable="plaintext-only"], [contenteditable="true"] { outline: 1px dashed #8fa699; outline-offset: 3px; border-radius: 1px; }
+    [contenteditable]:focus { outline: 2px solid var(--accent); background: #f1f7f3; }
+    [data-placeholder="true"] { color: #7a5625; }
+    [hidden] { display: none !important; }
+    @media (max-width: 640px) {
+      body { background: var(--paper); font-size: 14px; }
+      .editor { margin: 12px 16px; padding: 0; align-items: flex-start; flex-wrap: wrap; gap: 8px; }
+      .status { width: 100%; }
+      .resume { margin: 0; padding: 30px 24px 42px; box-shadow: none; }
+      h1 { font-size: 34px; }
+      .headline { font-size: 15px; }
+      .contact { gap: 6px 16px; }
+      .summary { font-size: 14.5px; }
+      section { padding-top: 21px; }
+    }
+    @media print {
+      @page { size: A4; margin: 14mm 16mm; }
+      body { background: #fff; color: #111; font-size: 10pt; line-height: 1.32; }
+      .editor { display: none !important; }
+      .resume { max-width: none; margin: 0; padding: 0; box-shadow: none; border-top-width: 2px; }
+      .identity { padding: 10px 0 13px; }
+      h1 { font-size: 27pt; }
+      .headline { font-size: 11pt; }
+      .contact { margin-top: 8px; font-size: 9pt; gap: 2px 14px; }
+      .contact a:has([data-optional][data-placeholder="true"]) { display: none; }
+      section { padding-top: 11px; }
+      body:not(.compact) section[aria-labelledby="projects-heading"] { break-before: page; }
+      h2 { font-size: 9pt; margin-bottom: 6px; break-after: avoid; }
+      h3 { font-size: 10.5pt; break-after: avoid; }
+      .summary { font-size: 10pt; line-height: 1.45; }
+      .role-meta, .qualification p { font-size: 9pt; }
+      p, li { orphans: 3; widows: 3; }
+      li { margin-bottom: 4px; break-inside: avoid; }
+      .workstream { margin: 12px 0 6px; }
+      .project, .qualification { break-inside: avoid; }
+      .recognition { margin-top: 13px; }
+      .compact .identity { padding: 5px 0 8px; }
+      .compact h1 { font-size: 23pt; margin-bottom: 4px; }
+      .compact section { padding-top: 8px; }
+      .compact h2 { margin-bottom: 3px; }
+      .compact .workstream { margin: 6px 0 3px; font-size: 10pt; }
+      .compact p, .compact li { margin-bottom: 2px; }
+      .compact .qualification + .qualification, .compact .recognition { margin-top: 5px; }
+      a { color: inherit; }
+      [contenteditable], [data-placeholder="true"] { outline: none !important; background: none !important; color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  
+
+  <main class="resume" aria-label="Aman Abhishek resume">
+    <header class="identity">
+      <h1>Aman Abhishek</h1>
+      <p class="headline">Forward Deployed Engineer | Data Engineering | Applied AI</p>
+      <div class="contact" aria-label="Contact details">
+        <span>Bengaluru, India</span>
+        <a href="mailto:amanabhishekofficial@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M3 6l9 7 9-7"></path></svg> <span>amanabhishekofficial@gmail.com</span></a>
+        <a href="tel:+919523669469"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h4l1 5-3 2a15 15 0 0 0 6 6l2-3 5 1v4a3 3 0 0 1-3 3C10 20 4 14 3 6a3 3 0 0 1 3-3Z"></path></svg> <span>+91-9523669469</span></a>
+        <a href="https://www.linkedin.com/in/amanabhishek/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg> <span class="label">LinkedIn</span><span class="profile-url">https://www.linkedin.com/in/amanabhishek/</span></a>
+        <a href="https://github.com/amanabhishek-dev"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> <span class="label">GitHub</span><span class="profile-url">https://github.com/amanabhishek-dev</span></a>
+      </div>
+    </header>
+
+    <section aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Professional Summary</h2>
+      <p class="summary">Forward Deployed Engineer at Deloitte, delivering data platforms and AI-assisted workflows for customer teams. Co-led a production DataOps platform used by 50+ developers and built an AI-powered testing automation for developers and testers. Built agentic AI workflows for proposal review and own an internal leave tool used by ~40 people. AWS Certified Solutions Architect - Associate.</p>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical Skills</h2>
+      
+      <div class="skills full-only">
+        <p><strong>Data engineering:</strong> <span>Python, PySpark, Databricks, Snowflake, SQL, ETL/ELT, Medallion architecture, slowly changing dimensions (SCD Type 1/2), change data capture (CDC), API/XML/JSON ingestion, data quality</span></p>
+        <p><strong>Applied AI:</strong> <span>Retrieval-augmented generation (RAG), hybrid keyword/semantic retrieval, embeddings, PDF parsing, optical character recognition (OCR), Markdown semantic chunking, AI test-case generation, agentic workflow design</span></p>
+        <p><strong>Application delivery:</strong> <span>Copilot-assisted React frontend and FastAPI/Python backend development, AWS API Gateway, Lambda, EC2, OpenID Connect (OIDC), database-backed authentication, Docker</span></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Professional Experience</h2>
+      <h3>Deloitte USI | Current role: Consultant, L35 | FDE</h3>
+      <p class="role-meta"><span>Bengaluru</span> <span aria-hidden="true">|</span> Company tenure: <span>Jan 2023 - Present</span></p>
+      <h4 class="workstream">Databricks Modernisation | DataStage and Snowflake Pipeline Migration</h4>
+      
+      <ul class="full-only">
+        <li>Built metadata-driven orchestration across Medallion layers and contributed over 50% of the migration framework code by personal estimate.</li>
+        <li>Built reusable SCD Type 1/2, CDC, append, truncate, file-split and API/XML/JSON load components with audit logging.</li>
+        <li>Standardised table configurations, resolved pipeline failures and automated data-quality checks with Python and PySpark.</li>
+        <li>Earlier assignments included pipeline maintenance, lineage documentation and integration validation.</li>
+      </ul>
+      <h4 class="workstream">DataOps Platform | Pipeline Automation and Monitoring</h4>
+      
+      <p class="workstream-context full-only">Contributed to the React frontend and FastAPI/Python backend with Copilot assistance for Snowflake and Databricks workflows.</p>
+      <ul class="full-only">
+        <li>Provided technical leadership to 2-3 engineers as the team took the platform from inception to production in approximately four months.</li>
+        <li>Built monitoring, data-quality and reconciliation dashboards that help teams investigate discrepancies between expected and actual loads.</li>
+        <li>Automated test generation from mappings and business rules, execution and results reporting across development, system integration and user acceptance testing.</li>
+        <li>Enabled teams to clone pipeline configurations across projects and environments.</li>
+        <li>The platform reduced pipeline metadata development effort by an estimated 50% on one engagement.</li>
+        <li>Integrated OIDC and password-based authentication, deployed to the product team's AWS EC2 server and supported the client production rollout.</li>
+        <li>Helped run knowledge-transfer sessions for developers and testers and prepared demonstration environments for proposal teams.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Selected Projects</h2>
+      
+      <article class="project full-only">
+        <h3>Claims Ingestion and Ledger | Deloitte Product POC</h3>
+        <p>Built Copilot-assisted Python ingestion of XML claims via API Gateway and Lambda into Snowflake. The ingestion workflow and claims ledger dashboard supported the team's first integrated Medicaid product demo. Retained raw and parsed payloads, implemented acknowledgements and queried service lines using VARIANT and LATERAL FLATTEN. The dashboard refreshed every 10 seconds.</p>
+      </article>
+      <article class="project full-only">
+        <h3>Document Intelligence | Deloitte POC</h3>
+        <p>Built document Q&amp;A combining keyword and semantic retrieval for proposals and system documentation.</p>
+        <p>Implemented PDF parsing, image extraction, OCR, Markdown-based semantic chunking and embeddings.</p>
+      </article>
+      <article class="project full-only">
+        <h3>Internal Applications | Deloitte</h3>
+        <p>Co-designed and built an AI-assisted workflow for proposal drafting, review and publication. The team uses it to assess new RFPs.</p>
+        <p>Built and launched a leave management application used by approximately 40 people across two teams. Replaced email chains and manual tracking with approvals, notifications and a shared calendar.</p>
+      </article>
+      <article class="project full-only">
+        <h3>Additional AWS and AI delivery | Test environments</h3>
+        <p>Mentored two junior teammates who now deliver agent workflows independently. Integrated their interface with my backend enhancements and deployed the application to EC2 for testing.</p>
+        <p>Configured IAM authentication and deployed a separate Lambda function in development and test. Connected the test function to an ECS application and resolved Sonar and Snyk findings.</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="certifications-heading">
+      <h2 id="certifications-heading">Certifications</h2>
+      <div class="qualification">
+        <h3>AWS Certified Solutions Architect - Associate</h3>
+        <p><span>Amazon Web Services | Issued 28 Dec 2024 | Expires 28 Dec 2027</span> | <a href="https://www.credly.com/badges/302ac097-c8f2-4afe-bd48-e115c4fd6b31/" rel="noreferrer">Verify AWS credential</a></p>
+      </div>
+      <div class="qualification">
+        <h3>Certified Partner Specialist Gemini Enterprise Deployment</h3>
+        <p><span>Google Cloud | Issued 27 Aug 2026 | Expires 27 Feb 2027</span> | <a href="https://www.credly.com/go/Nor13Fqp" rel="noreferrer">Verify Google Cloud credential</a></p>
+      </div>
+    </section>
+
+    <section class="recognition" aria-labelledby="recognition-heading">
+      <h2 id="recognition-heading">Recognition</h2>
+      <p>4+ Applause Awards at Deloitte, including two in 2026 for GenAI adoption, Databricks modernisation, AI-powered testing, proposal workflows and leave management.</p>
+      <p>Deloitte GPS AI in Action (2026): Joint third prize for the DataOps platform submission. Presented at the subsequent AI&amp;E Solution Showcase as one of four winning teams.</p>
+    </section>
+
+    <section aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <h3>Bachelor of Technology, Electrical Engineering</h3>
+      <p class="role-meta"><span>BIT Sindri, Jharkhand</span> | <span>2022</span></p>
+    </section>
+  </main>
+
+  
+
+</body></html>
